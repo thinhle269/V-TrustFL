@@ -1,5 +1,5 @@
-# V-TrustFL
-# V-TrustFL: Federated Learning with Neuro-Fuzzy Dynamic Trust for Continuous Authentication
+# V-TrustFL---  updating this project with dynamic/adaptive hyparamter==> HV-Trust...
+# V-TrustFL: Federated Learning with Neuro-Fuzzy Dynamic Trust for Continuous Authentication ==> add new dataset
 
 A robust Continuous Authentication (CA) framework built on **Federated Learning (FL)** combined with a **Neuro-Fuzzy** inference system to evaluate dynamic trust scores in Zero-Trust environments.
 
